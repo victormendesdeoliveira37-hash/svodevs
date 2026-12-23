@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SVO Dev | Lojas online</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2096%2096%22%20width%3D%221024%22%20height%3D%221024%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22ig%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2276%22%20y2%3D%2232%22%3E%3Cstop%20stop-color%3D%22%23d78bff%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%238b5cf6%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233ee7ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2296%22%20height%3D%2296%22%20rx%3D%2222%22%20fill%3D%22%230b0714%22/%3E%3Cg%20transform%3D%22translate%289%2032%29%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url%28%23ig%29%22%20stroke-width%3D%224.2%22%20stroke-linejoin%3D%22miter%22%3E%3Cpath%20d%3D%22M24%206H9L5%2010v2l4%204h11l4%204v2l-4%204H4%22/%3E%3Cpath%20d%3D%22M29%204l10%2021%2010-21%22/%3E%3Cpath%20d%3D%22M64%205.5l10%205.5v10l-10%205.5L54%2021V11z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M61%2013l4%203-4%203%22%20fill%3D%22none%22%20stroke%3D%22%233ee7ff%22%20stroke-width%3D%222.2%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="claude:search" content="Página de vendas em português para planos de criação de loja online: Classic, Gold e Platinum, com demonstração de pedido e montagem de mensagem para WhatsApp. Visual preto e roxo.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* layout: hero com loja de exemplo, benefícios, três planos, pedido. Visual escuro único. */
+:root{color-scheme:dark;--bg:#0b090e;--panel:#15111b;--line:#2b2433;--fg:#f6f3f9;--mute:#aca3b8;--roxo:#c26be6;--roxo2:#5b1672;--ouro:#eab13c;--prata:#c9c9cf;--tinta:#140f19;--papel:#fbfafc;
+--h:Montserrat,system-ui,sans-serif;--t:Inter,system-ui,sans-serif}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--t)}
+*{box-sizing:border-box}
+.w{max-width:1080px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--h);line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,3.7rem);font-weight:800;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--roxo);display:block}
+h2{font-size:clamp(1.6rem,3.6vw,2.2rem);margin-bottom:28px}
+p{margin:0}.mute{color:var(--mute)}
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:18px}
+.logo{font:800 1.5rem var(--h);color:var(--roxo)}
+a{color:inherit}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 24px;background:var(--roxo);color:var(--tinta);font:600 15px var(--t);text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:var(--fg);border:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding-block:40px 72px}
+.hero>*{min-width:0}.hero p{margin:20px 0 28px;max-width:46ch;font-size:1.1rem}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.loja{background:var(--papel);color:var(--tinta);border-radius:28px;padding:18px;box-shadow:0 30px 90px -30px var(--roxo);max-width:360px;width:100%;margin:auto}
+.loja small{display:block;text-align:center;color:var(--roxo2);margin-bottom:10px}
+.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--prata)}
+.item b{display:block}.item button{width:36px;height:36px;border-radius:50%;border:0;background:var(--roxo2);color:var(--papel);font-size:20px;cursor:pointer}
+.total{display:flex;justify-content:space-between;padding-top:14px;font:800 1.15rem var(--h)}
+section{padding-block:56px;border-top:1px solid var(--line)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.g3>*{min-width:0}
+.plano{background:var(--papel);color:var(--tinta);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:2px solid var(--c)}
+.plano header{background:var(--c);color:var(--ct);padding:18px;text-align:center}
+.preco{font:800 3rem var(--h);text-align:center;padding-top:20px}.preco i{font:600 1.1rem var(--h)}
+ul{list-style:none;margin:0;padding:16px 22px 24px;flex:1}li{padding:7px 0 7px 28px;position:relative}
+li:before{content:"✓";position:absolute;left:0;font-weight:800;color:var(--roxo2)}
+.plano .btn{margin:0 22px 22px;background:var(--tinta);color:var(--papel)}
+.dom{margin-top:24px;padding:18px 22px;background:var(--panel);border-radius:14px}
+form{display:grid;gap:14px;max-width:560px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:400 16px var(--t);padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--fg);width:100%}
+label.ck{display:flex;gap:10px;align-items:center;font-weight:400}.ck input{width:auto}
+footer{padding-block:32px;text-align:center;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:820px){.hero,.g3{grid-template-columns:1fr}}
+body{margin:0}[hidden]{display:none!important}
+.hero{display:block;text-align:center;padding-block:56px 48px}.hero h1{max-width:16ch;margin:auto}.hero p{margin:20px auto 28px}.hero .acts{justify-content:center}
+.avals{padding-bottom:56px;text-align:center}
+.faixa{overflow-x:auto;text-align:left;scrollbar-width:none}
+#trilho{display:flex;width:max-content}
+#trilho.passa{animation:passa linear infinite}.faixa:hover #trilho,.faixa:focus-within #trilho,.faixa:focus #trilho{animation-play-state:paused}
+@keyframes passa{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#trilho.passa{animation:none}[aria-hidden=true].aval{display:none}}
+.aval{width:280px;margin-right:16px;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere}
+.aval b,.aval span{display:block}.aval span{color:var(--ouro);font-size:1.2rem;margin:4px 0}
+dialog{width:min(440px,calc(100% - 32px));background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:18px;padding:24px}
+dialog::backdrop{background:#000b}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:600}
+.estrelas{display:flex;flex-direction:row-reverse;justify-content:flex-end}
+.estrelas input{position:absolute;opacity:0;width:1px}.estrelas label{display:block;font-size:2.2rem;color:var(--line);cursor:pointer;padding-right:4px}
+.estrelas input:checked~label,.estrelas label:hover,.estrelas label:hover~label{color:var(--ouro)}
+.estrelas input:focus-visible+label{outline:2px solid var(--fg)}
+body{background:radial-gradient(900px 520px at 50% -80px,#5b167299,transparent 70%),radial-gradient(600px 400px at 100% 40%,#c26be622,transparent 70%),var(--bg)}
+.hero{padding-block:32px 24px}.hero h1{font-size:clamp(2.3rem,6vw,3.8rem)}
+.hero h1 em{background:linear-gradient(90deg,#e4b3f7,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
+.selo{display:inline-block;margin-bottom:22px;padding:6px 14px;border-radius:99px;border:1px solid #c26be655;background:#c26be61a;font-size:13px}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--roxo)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding-bottom:32px}
+.chips span,.aval{background:#ffffff0a;border:1px solid #ffffff18;backdrop-filter:blur(10px)}.chips span{padding:8px 16px;border-radius:12px;font-size:14px}
+.faixa{mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.aval small{display:inline-block;margin-bottom:8px;padding:2px 8px;border-radius:6px;background:var(--ouro);color:var(--tinta);font-weight:600}
+#planos{border-top:0;padding-top:16px}
+.faixa{overflow:hidden}.aval{flex:none;transition:opacity .7s,transform .7s}.aval.saindo{opacity:0;transform:scale(.9)}
+body.inicio{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.inicio>.w{flex:1;min-height:0;width:100%;display:flex;flex-direction:column}
+.inicio footer{display:none}.inicio nav{padding-block:10px}.inicio nav .btn{padding:8px 16px}
+.inicio #telaInicio{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;padding-bottom:10px}
+.inicio .hero{padding:0}.inicio .hero h1{font-size:clamp(1.6rem,min(8vw,6.4vh),3.8rem);max-width:20ch}
+.inicio .hero p{margin:1.4vh auto 2vh;font-size:clamp(.85rem,2vh,1.1rem);line-height:1.45}
+.inicio .selo{margin-bottom:1.4vh;padding:3px 12px}.inicio .btn{padding-block:clamp(8px,1.5vh,13px)}
+.inicio .chips{padding:0;gap:8px}.inicio .chips span{padding:4px 10px;font-size:12px}
+.inicio .avals{padding:0}.inicio .avals h2{font-size:1.15rem;margin-bottom:8px}
+.inicio .aval{width:260px;padding:10px 14px;line-height:1.4;font-size:14px}.inicio .aval p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.inicio .aval small{margin-bottom:2px;font-size:11px}.inicio .aval span{font-size:1rem;margin:0}
+@media(max-height:620px){.inicio .chips,.inicio .selo{display:none}}
+@media(max-height:500px){body.inicio{height:auto;min-height:100dvh;overflow:auto}}
+body{background:radial-gradient(800px 500px at 50% -60px,#7a1fa080,transparent 70%),radial-gradient(600px 500px at 100% 70%,#0891b240,transparent 70%),#07050d}
+.fundo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.fundo:before{content:"";position:absolute;inset:0;background:linear-gradient(#8b5cf61a 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#8b5cf61a 1px,transparent 1px) 0 0/44px 44px;mask-image:radial-gradient(circle at 50% 30%,#000,transparent 80%)}
+.chao{position:absolute;left:-50%;right:-50%;bottom:0;height:34%;background:linear-gradient(#3ee7ff30 1px,transparent 1px) 0 0/100% 28px,linear-gradient(90deg,#c26be640 1px,transparent 1px) 0 0/60px 100%;transform:perspective(300px) rotateX(55deg);transform-origin:bottom;mask-image:linear-gradient(transparent,#000)}
+.chuva{display:none}.inicio .chuva{display:block}
+.chuva svg{position:absolute;translate:0 0;opacity:.4;filter:drop-shadow(0 0 6px #a855f7);animation:cair linear infinite;top:0}
+@keyframes cair{0%{top:-60px;opacity:0}12%{opacity:.55}75%{opacity:.55}100%{top:100%;opacity:0}}
+
+.hero h1 em{background:linear-gradient(90deg,#d78bff,#3ee7ff);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 14px #a855f780)}
+.btn{border-radius:6px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+#telaInicio .btn:not(.o),#enviar,#f .btn:not(.o){background:linear-gradient(90deg,#c26be6,#3ee7ff)}
+.btn.o{border-color:#8b5cf6;background:#8b5cf62e}
+.selo,.chips span,.aval{border-color:#8b5cf666;box-shadow:inset 0 0 18px #8b5cf61f}
+.st{display:inline-block;width:1em;height:1em;background:#3a3148;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M12%201.5l3%207%207.5.7-5.700%205%201.700%207.400L12%2017.700l-6.500%203.900%201.700-7.400-5.700-5%207.500-.700z%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M12%201.5l3%207%207.5.7-5.700%205%201.700%207.400L12%2017.700l-6.500%203.900%201.700-7.400-5.700-5%207.500-.700z%22/%3E%3C/svg%3E") center/contain no-repeat}
+.st.on{background:linear-gradient(135deg,#e4a8ff,#8b5cf6 55%,#3ee7ff)}
+.estrelas label{width:44px;height:40px;padding:0;background:#3a3148;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M12%201.5l3%207%207.5.7-5.700%205%201.700%207.400L12%2017.700l-6.500%203.900%201.700-7.400-5.700-5%207.500-.700z%22/%3E%3C/svg%3E") center/34px no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22black%22%3E%3Cpath%20d%3D%22M12%201.5l3%207%207.5.7-5.700%205%201.700%207.400L12%2017.700l-6.500%203.900%201.700-7.400-5.700-5%207.500-.700z%22/%3E%3C/svg%3E") center/34px no-repeat}
+.estrelas input:checked~label,.estrelas label:hover,.estrelas label:hover~label{background:linear-gradient(135deg,#e4a8ff,#8b5cf6 55%,#3ee7ff)}
+.estrelas input:focus-visible+label{transform:scale(1.2)}
+li:before{content:"";width:15px;height:15px;left:2px;top:.75em;background:var(--m);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%223.500%22%20stroke-linecap%3D%22square%22%3E%3Cpath%20d%3D%22M4%2012.5l5%205L20%206.500%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%223.500%22%20stroke-linecap%3D%22square%22%3E%3Cpath%20d%3D%22M4%2012.5l5%205L20%206.500%22/%3E%3C/svg%3E") center/contain no-repeat}
+.plano{--m:linear-gradient(135deg,#fff,#8e93a1 45%,#e8ebf2 65%,#777d8c);position:relative;border:2px solid transparent;color:var(--fg);background:linear-gradient(#131019,#131019) padding-box,var(--m) border-box;box-shadow:inset 0 1px 0 #ffffff40,inset 0 -8px 20px #0008,0 18px 40px -20px #c9c9cf80}
+.plano:nth-child(2){--m:linear-gradient(135deg,#fff3b0,#b97f0f 45%,#ffe58a 65%,#94620a);box-shadow:inset 0 1px 0 #ffe58a66,inset 0 -8px 20px #0008,0 18px 44px -18px #eab13c99}
+.plano:nth-child(3){--m:linear-gradient(135deg,#f3d9ff,#7c2d9e 40%,#8ff3ff 65%,#6d28d9);box-shadow:inset 0 2px 0 #f3d9ff80,inset 0 0 30px #a855f74d,0 0 18px #a855f7b3,0 0 55px #3ee7ff40,0 8px 0 #3b0f4d}
+.plano header{background:var(--m);color:var(--tinta)}
+.plano:nth-child(3):after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff26 48%,transparent 61%) no-repeat;background-size:250% 100%;animation:brilho 3.5s ease-in-out infinite}
+@keyframes brilho{from{background-position:150% 0}to{background-position:-80% 0}}
+@media(prefers-reduced-motion:reduce){.plano:nth-child(3):after{display:none}}
+.plano .btn{background:var(--m);color:var(--tinta)}
+.plano:nth-child(3) header,.plano:nth-child(3) .btn{background:linear-gradient(135deg,#f3d9ff,#c58cff 40%,#8ff3ff 65%,#b9a2ff)}
+.entra{animation:entra .6s .15s cubic-bezier(.2,.8,.2,1) both}
+@keyframes entra{from{opacity:0;transform:translateY(28px) scale(.97);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+#cortina{position:fixed;inset:0;z-index:20;pointer-events:none;visibility:hidden;background:linear-gradient(100deg,transparent 20%,#8b5cf6cc 45%,#3ee7ffee 50%,#8b5cf6cc 55%,transparent 80%)}
+#cortina.passar{animation:passar .65s ease-in-out}
+@keyframes passar{from{visibility:visible;transform:translateX(100%)}to{visibility:visible;transform:translateX(-100%)}}
+dialog[open]{animation:entra .5s cubic-bezier(.2,.8,.2,1) both}
+dialog[open]::backdrop{animation:surge .4s both}@keyframes surge{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){#cortina{display:none}.entra,dialog[open]{animation:surge .3s both}}
+.marca{display:flex;align-items:center;gap:8px;text-decoration:none;font:800 1.1rem var(--h);white-space:nowrap}
+.menu{display:flex;gap:18px;margin-left:auto;margin-right:18px;font-size:14px}.menu a{text-decoration:none;white-space:nowrap}
+nav{flex-wrap:wrap;gap:8px}
+@media(max-width:560px){nav .menu{order:3;width:100%;justify-content:center;margin:0}}
+.pg{border:0;padding-top:16px}.intro{max-width:56ch;margin-bottom:24px}.cond{margin:-16px 0 24px}
+.devs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.dev{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:24px;border:1px solid #8b5cf666;border-radius:18px;background:#ffffff0a}
+.ig{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.dev .fone{background:linear-gradient(90deg,#c26be6,#3ee7ff)}
+details{border:1px solid #8b5cf666;border-radius:12px;padding:14px 18px;margin-bottom:12px;background:#ffffff0a;max-width:760px}
+summary{cursor:pointer;font-weight:600}details p{margin-top:8px}
+.dv{font:800 12px var(--h);letter-spacing:.3em;color:var(--mute)}
+#cookies{position:fixed;z-index:15;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:560px;margin:auto;padding:16px 18px;background:#120c1df2;border:1px solid #8b5cf6;border-radius:16px;box-shadow:0 0 30px #8b5cf666;font-size:14px;animation:entra .5s .6s both}
+#cookies p{margin-bottom:12px}#cookies div{display:flex;gap:10px}#cookies .btn{flex:1}
+#login{max-width:400px;margin:auto}.topo,.ferr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}.topo h2{margin:0}
+.ferr{justify-content:flex-start;margin-block:16px}.ferr select,.ferr input{width:auto;flex:1;min-width:150px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:20px}
+.nums div,.item-av{padding:16px;border:1px solid #8b5cf666;border-radius:14px;background:#ffffff0a}.nums b{display:block;font:800 1.8rem var(--h)}
+.item-av{margin-bottom:12px;overflow-wrap:anywhere}.item-av>b,.item-av>span,.item-av>small{display:block}.item-av .btn{padding:8px 16px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#c26be6"/><stop offset="1" stop-color="#3ee7ff"/></linearGradient><symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></symbol><symbol id="i-term" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 9l4 3-4 3M12 16h6"/></symbol><symbol id="i-git" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.500"/><circle cx="6" cy="19" r="2.500"/><circle cx="18" cy="8" r="2.500"/><path d="M6 7.500v9M18 10.500c0 5-12 3-12 6"/></symbol><symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></symbol><symbol id="i-note" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1"/><path d="M2 20h20"/></symbol><symbol id="i-braces" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3c-4 0 0 8-5 9 5 1 1 9 5 9M15 3c4 0 0 8 5 9-5 1-1 9-5 9"/></symbol><symbol id="i-bug" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="7" width="8" height="13" rx="4"/><path d="M9 4l2 3M15 4l-2 3M8 11H3M8 16l-4 3M16 11h5M16 16l4 3"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19h10a5 5 0 000-10 6 6 0 00-11.500 1.500A4.300 4.300 0 007 19z"/></symbol><symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.500h.1M7 17.500h.1"/></symbol></defs></svg><div class="fundo" aria-hidden="true"><div class="chao"></div><div class="chuva"><svg style="left:3%;width:40px;height:40px;animation-duration:9s;animation-delay:-2s;top:77%"><use href="#i-code"/></svg><svg style="left:12%;width:26px;height:26px;animation-duration:13s;animation-delay:-13s;top:33%"><use href="#i-term"/></svg><svg style="left:21%;width:32px;height:32px;animation-duration:11s;animation-delay:-7s;top:4%"><use href="#i-git"/></svg><svg style="left:31%;width:22px;height:22px;animation-duration:14s;animation-delay:-19s;top:90%"><use href="#i-db"/></svg><svg style="left:42%;width:28px;height:28px;animation-duration:12s;animation-delay:-3s;top:61%"><use href="#i-note"/></svg><svg style="left:55%;width:24px;height:24px;animation-duration:14s;animation-delay:-15s;top:58%"><use href="#i-braces"/></svg><svg style="left:66%;width:34px;height:34px;animation-duration:10s;animation-delay:-9s;top:31%"><use href="#i-bug"/></svg><svg style="left:75%;width:26px;height:26px;animation-duration:13s;animation-delay:-1s;top:20%"><use href="#i-cloud"/></svg><svg style="left:85%;width:42px;height:42px;animation-duration:10s;animation-delay:-11s;top:32%"><use href="#i-chip"/></svg><svg style="left:93%;width:28px;height:28px;animation-duration:11s;animation-delay:-5s;top:2%"><use href="#i-server"/></svg><svg style="left:8%;width:24px;height:24px;animation-duration:15s;animation-delay:-22s;top:86%"><use href="#i-code"/></svg><svg style="left:89%;width:22px;height:22px;animation-duration:16s;animation-delay:-20s;top:1%"><use href="#i-term"/></svg><svg style="left:48%;width:36px;height:36px;animation-duration:11s;animation-delay:-12s;top:32%"><use href="#i-git"/></svg><svg style="left:70%;width:20px;height:20px;animation-duration:16s;animation-delay:-6s;top:16%"><use href="#i-db"/></svg></div></div>
+<div class="w">
+<nav><a class="marca" href="#admin" aria-label="SVO Dev, área restrita"><svg viewBox="0 0 78 32" width="68" height="28" aria-hidden="true"><defs><linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="76" y2="32"><stop stop-color="#d78bff"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3ee7ff"/></linearGradient></defs><g fill="none" stroke="url(#lg)" stroke-width="4.2" stroke-linejoin="miter"><path d="M24 6H9L5 10v2l4 4h11l4 4v2l-4 4H4"/><path d="M29 4l10 21 10-21"/><path d="M64 5.5l10 5.5v10l-10 5.5L54 21V11z"/></g><path d="M61 13l4 3-4 3" fill="none" stroke="#3ee7ff" stroke-width="2.2"/></svg><span class="dv">DEV</span></a><span class="menu"><a href="#sobre">Sobre nós</a><a href="#faq">Dúvidas</a></span><a class="btn o" href="#planos">Pedir meu site</a></nav>
+<div id="telaInicio"><div class="hero"><span class="selo">Lojas online sob medida</span>
+ <h1>Tenha sua loja online <em>simples e profissional</em></h1>
+ <p class="mute">Um site aumenta suas vendas, conquista mais clientes e fortalece sua marca na internet.</p>
+ <div class="acts"><a class="btn" href="#planos">Ver Planos</a><button class="btn o" id="abrir">Avaliar Dev</button></div>
+</div>
+<div class="chips"><span>Venda 24h por dia</span><span>Catálogo profissional</span><span>Estoque e pedidos</span></div>
+<div class="avals"><h2>Avaliações</h2><p class="mute" id="vazio">Ainda não há avaliações. Seja o primeiro a avaliar.</p><div class="faixa" tabindex="0"><div id="trilho"></div></div></div>
+
+</div><div id="telaPlanos" hidden><p style="padding-block:8px 16px"><a class="btn o" href="#inicio">← Voltar</a></p><section id="planos"><h2>Escolha seu plano</h2><p class="mute cond">Pagamento único, somente via Pix. Entrega em 14 dias.</p><div class="g3" id="cards"></div>
+<p class="dom"><b>Taxa do domínio .com.br: R$ 50,00 por ano</b><br><span class="mute">Para usar um endereço .com.br é preciso pagar um registro anual à entidade responsável por essa terminação. A taxa do domínio é cobrada à parte do plano.</span></p></section>
+<section id="pedido" hidden><h2>Monte seu pedido</h2>
+<form id="f">
+ <label>Seu nome<input id="nome" required autocomplete="name"></label>
+ <label>Nome do seu negócio<input id="neg" required></label>
+ <label>Plano<select id="plano"></select></label>
+ <label class="ck"><input type="checkbox" id="dom">Quero domínio .com.br (R$ 50,00 por ano)</label>
+ <button class="btn">Enviar pedido pelo WhatsApp</button>
+</form></section>
+</div><div id="telaSobre" hidden><p style="padding-block:8px 16px"><a class="btn o" href="#inicio">← Voltar</a></p><section class="pg"><h2>Sobre nós</h2>
+<p class="mute intro">Somos a SVO Dev, dois desenvolvedores que criam lojas online simples e profissionais para o seu negócio.</p>
+<div class="devs">
+<article class="dev"><h3>Victor Mendes de Oliveira</h3><p class="mute">Desenvolvedor</p><a class="ig" href="https://instagram.com/victoormendes8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>@victoormendes8</a>
+<a class="btn fone" href="https://wa.me/5574999940524?text=Ol%C3%A1%2C%20Victor%21%20Vim%20pelo%20site%20da%20SVO%20Dev%20e%20quero%20saber%20mais%20sobre%20a%20cria%C3%A7%C3%A3o%20da%20minha%20loja%20online." target="_blank" rel="noopener">WhatsApp (74) 99994-0524</a></article>
+<article class="dev"><h3>Saulo dos Santos Azevedo</h3><p class="mute">Desenvolvedor</p><a class="ig" href="https://instagram.com/saulodossantosazevedo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>@saulodossantosazevedo</a></article>
+</div></section></div>
+<div id="telaFaq" hidden><p style="padding-block:8px 16px"><a class="btn o" href="#inicio">← Voltar</a></p><section class="pg"><h2>Perguntas frequentes</h2><details><summary>Quanto tempo leva para o site ficar pronto?</summary><p class="mute">A entrega é feita em 14 dias. Se quiser adiantar o trabalho, já separe o nome do negócio, a logo, as fotos e os preços dos produtos e conte para nós as cores e o estilo que você prefere.</p></details><details><summary>Como faço o pagamento?</summary><p class="mute">Trabalhamos somente com Pix. É uma forma rápida e prática: você escolhe o plano, fala com a gente pelo WhatsApp e combinamos todos os detalhes antes de pagar.</p></details><details><summary>O plano é mensalidade?</summary><p class="mute">Não. O valor do plano é pago uma única vez. A única cobrança que se repete é a do domínio .com.br, caso você queira ter um endereço próprio, que é renovado todo ano.</p></details><details><summary>O domínio está incluso no plano?</summary><p class="mute">Não. O domínio é o endereço do seu site na internet, como sualoja.com.br. A taxa é de R$ 50,00 por ano e é cobrada à parte. Ela deixa sua loja com um nome próprio, mais fácil de lembrar e de divulgar.</p></details><details><summary>Como funciona a manutenção do Platinum?</summary><p class="mute">Quem escolhe o Platinum tem a manutenção mensal grátis durante os primeiros 6 meses. Assim você começa a vender com o nosso acompanhamento. Antes de fechar o plano, tire com a gente qualquer dúvida sobre o que acontece depois desse período.</p></details><details><summary>Tenho suporte depois da entrega?</summary><p class="mute">Depende do plano. O Classic não inclui suporte extra após a entrega, mas a garantia legal é respeitada. O Gold traz ajuda para cadastrar produtos, usar o painel, controlar o estoque e configurar o WhatsApp Business e o Instagram. O Platinum inclui tudo do Gold e mais 30 dias de suporte.</p></details><details><summary>Posso cadastrar e alterar meus produtos?</summary><p class="mute">Sim. Todos os planos têm um painel administrativo, onde você organiza o catálogo e acompanha os pedidos. Se preferir ajuda para começar, os planos Gold e Platinum incluem apoio no cadastro e orientação de uso.</p></details><details><summary>Meu e-mail aparece quando eu faço uma avaliação?</summary><p class="mute">Não por completo. A equipe SVO Dev vê o endereço no painel interno, mas no site mostramos apenas a primeira letra e o provedor, por exemplo m**********@gmail.com. A sua nota em estrelas e a sua mensagem aparecem no site depois que a avaliação é aprovada.</p></details></section></div>
+<div id="telaAdmin" hidden><p style="padding-block:8px 16px"><a class="btn o" href="#inicio">← Voltar ao site</a></p><section class="pg">
+<form id="login"><h2>Área restrita</h2><p class="mute">Somente para a equipe SVO Dev. Se você chegou aqui sem querer, é só voltar.</p>
+<label>E-mail<input type="email" id="lemail" required autocomplete="username"></label>
+<label>Senha<input type="password" id="lsenha" required autocomplete="current-password"></label>
+<button class="btn" id="entrar">Entrar</button><p id="lstatus" role="status"></p></form>
+<div id="painel" hidden>
+ <div class="topo"><h2>Painel de avaliações</h2><button class="btn o" id="sair">Sair</button></div>
+ <div class="nums" id="nums"></div>
+ <div class="ferr"><select id="filtro" aria-label="Filtrar"><option value="todas">Todas</option><option value="pendentes" selected>Pendentes</option><option value="aprovadas">Aprovadas</option></select>
+ <input id="busca" type="search" placeholder="Buscar por e-mail ou texto" aria-label="Buscar">
+ <button class="btn o" id="atualizar">Atualizar</button><button class="btn o" id="csv">Baixar planilha</button></div>
+ <p id="pstatus" role="status"></p><div id="lista"></div>
+</div></section></div>
+<footer>Invista no seu negócio. Tenha uma loja online!</footer>
+</div>
+<div id="cortina" aria-hidden="true"></div>
+<dialog id="dlg"><form id="av">
+ <h3>Avaliar Dev</h3>
+ <label>E-mail<input type="email" id="email" required autocomplete="email"></label>
+ <p class="mute">No site, seu e-mail aparece assim: m**********@gmail.com. Só a equipe SVO Dev vê o endereço completo.</p>
+ <fieldset><legend>Estrelas</legend><div class="estrelas"><input type="radio" name="nota" id="n5" value="5" required><label for="n5" aria-label="5 estrelas"></label><input type="radio" name="nota" id="n4" value="4" required><label for="n4" aria-label="4 estrelas"></label><input type="radio" name="nota" id="n3" value="3" required><label for="n3" aria-label="3 estrelas"></label><input type="radio" name="nota" id="n2" value="2" required><label for="n2" aria-label="2 estrelas"></label><input type="radio" name="nota" id="n1" value="1" required><label for="n1" aria-label="1 estrela"></label></div></fieldset>
+ <label>Mensagem<textarea id="texto" rows="4" maxlength="240" required></textarea></label>
+ <p class="acts"><button class="btn" id="enviar">Enviar avaliação</button><button type="button" class="btn o" id="fechar">Fechar</button></p>
+ <p id="status" role="status"></p>
+</form></dialog>
+<div id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+<p><b>Cookies</b><br>Este site não usa cookies de rastreamento nem de publicidade. Guardamos neste navegador apenas a sua escolha neste aviso.</p>
+<div><button class="btn" data-c="aceito">Aceitar</button><button class="btn o" data-c="recusado">Recusar</button></div></div>
+<script>
+(()=>{const box=document.getElementById("cookies");let v;try{v=localStorage.getItem("cookies")}catch{}
+box.hidden=!!v;box.querySelectorAll("button").forEach(b=>b.onclick=()=>{try{localStorage.setItem("cookies",b.dataset.c)}catch{}box.hidden=true})})();
+</script>
+<script>
+const WHATSAPP="5574999940524"; // coloque aqui: 55 + DDD + número, só dígitos
+// Avaliações: cole aqui os dados do seu projeto Supabase (ver LEIA-ME)
+const SUPABASE_URL="https://gybrjwiwmsjrrvqhpddn.supabase.co";
+const SUPABASE_KEY="sb_publishable_p6r87W5ZMi2SNR2m5uylWw_oBoLvEax"; // somente a chave pública (anon / publishable)
+const $=id=>document.getElementById(id),brl=v=>"R$ "+v.toFixed(2).replace(".",",");
+const P=[["Classic",109.9,"var(--prata)","var(--tinta)",["Personalizável do seu jeito","Catálogo de produtos","Carrinho e pedidos","Painel administrativo","Sem suporte extra após a entrega, respeitada a garantia legal"]],
+["Gold",149.9,"var(--ouro)","var(--tinta)",["Tudo do Classic","Ajuda para cadastrar produtos","Orientação para usar o painel","Ajuda com controle de estoque","Ajuda e configuração do WhatsApp Business e Instagram"]],
+["Platinum",199.9,"var(--roxo2)","var(--papel)",["Tudo do Gold","Suporte por 30 dias","Alterações visuais especiais","Temas e banners de datas comemorativas","Manutenção mensal grátis nos primeiros 6 meses"]]];
+P.forEach(([nm,p,c,ct,l],i)=>{const [r,cent]=p.toFixed(2).split(".");
+$("cards").insertAdjacentHTML("beforeend",`<article class="plano" style="--c:${c};--ct:${ct}"><header><h3>${nm}</h3></header><div class="preco"><i>R$</i> ${r}<i>,${cent}</i></div><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn" href="#pedido" data-i="${i}">Quero o ${nm}</a></article>`);
+$("plano").add(new Option(`${nm} – ${brl(p)}`,i))});
+document.querySelectorAll("[data-i]").forEach(a=>a.onclick=e=>{e.preventDefault();$("plano").value=a.dataset.i;$("pedido").hidden=false;reinicia($("pedido"),"entra");$("pedido").scrollIntoView();$("nome").focus({preventScroll:true})});
+$("f").onsubmit=e=>{e.preventDefault();
+const m=`Olá! Vim pelo site da SVO Dev. Sou ${$("nome").value}, do negócio ${$("neg").value}. Quero o plano ${$("plano").selectedOptions[0].text}${$("dom").checked?" com domínio .com.br (R$ 50,00 por ano)":""}.`;
+location.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`};
+const ligado=SUPABASE_URL&&SUPABASE_KEY;
+const api=(q,o={})=>fetch(`${SUPABASE_URL}/rest/v1/avaliacoes${q}`,{...o,headers:{apikey:SUPABASE_KEY,"Content-Type":"application/json",...(SUPABASE_KEY.startsWith("eyJ")?{Authorization:"Bearer "+SUPABASE_KEY}:{})}}).then(r=>{if(!r.ok)throw r;return r});
+let timer;
+function girar(){clearInterval(timer);const t=$("trilho");if(t.children.length<2)return;
+ timer=setInterval(()=>{const c=t.firstElementChild;if(document.hidden||$("telaInicio").hidden||t.matches(":hover")&&matchMedia("(hover:hover)").matches)return;
+  t.style.transition="transform .7s ease";t.style.transform=`translateX(-${c.offsetWidth+16}px)`;c.classList.add("saindo");
+  setTimeout(()=>{t.style.transition="none";t.style.transform="";c.classList.remove("saindo");t.append(c)},750)},2200)}
+function mostrar(l){
+ $("vazio").hidden=l.length>0;$("trilho").textContent="";
+ const passa=false;
+ (passa?[...l,...l]:l).forEach((a,i)=>{const c=document.createElement("article");c.className="aval";if(i>=l.length)c.setAttribute("aria-hidden","true");
+  [["b",a.email],["span",""],["p",a.mensagem]].forEach(([t,x])=>{const el=document.createElement(t);el.textContent=x;c.append(el)});
+  for(let k=0;k<5;k++){const st=document.createElement("i");st.className="st"+(k<a.nota?" on":"");c.querySelector("span").append(st)}
+  c.querySelector("span").setAttribute("role","img");c.querySelector("span").setAttribute("aria-label",a.nota+" de 5 estrelas");$("trilho").append(c)});
+ girar();
+}
+const TELAS={"#planos":"telaPlanos","#pedido":"telaPlanos","#sobre":"telaSobre","#faq":"telaFaq","#admin":"telaAdmin"};
+const atual=()=>TELAS[location.hash]||"telaInicio";
+function tela(){const v=atual();document.body.classList.toggle("inicio",v==="telaInicio");
+ ["telaInicio","telaPlanos","telaSobre","telaFaq","telaAdmin"].forEach(i=>$(i).hidden=i!==v);$("pedido").hidden=true;scrollTo({top:0,behavior:"instant"})}
+// animação de troca de tela
+const reinicia=(el,c)=>{el.classList.remove(c);void el.offsetWidth;el.classList.add(c)};
+addEventListener("hashchange",()=>{tela();reinicia($(atual()),"entra");reinicia($("cortina"),"passar")});
+tela();
+const carregar=()=>ligado&&api("_publicas?select=email,nota,mensagem&order=destaque.desc,criada_em.desc&limit=30").then(r=>r.json()).then(mostrar).catch(()=>$("vazio").textContent="Não foi possível carregar as avaliações agora.");
+carregar();
+$("abrir").onclick=()=>{$("status").textContent="";$("dlg").showModal();reinicia($("cortina"),"passar")};
+$("fechar").onclick=()=>$("dlg").close();
+$("av").onsubmit=async e=>{e.preventDefault();
+ if(!ligado){$("status").textContent="As avaliações ainda não foram ativadas. Nada foi enviado.";return}
+ $("enviar").disabled=true;
+ try{await api("",{method:"POST",body:JSON.stringify({email:$("email").value.trim(),nota:+document.querySelector("[name=nota]:checked").value,mensagem:$("texto").value.trim()})});
+  $("av").reset();$("status").textContent="Obrigado! Sua avaliação aparece depois de aprovada."}
+ catch{$("status").textContent="Não foi possível enviar. Tente novamente."}
+ $("enviar").disabled=false};
+
+// ===== painel administrativo =====
+let token="",todas=[];
+try{token=sessionStorage.getItem("svo_token")||""}catch{}
+const guardar=t=>{token=t;try{t?sessionStorage.setItem("svo_token",t):sessionStorage.removeItem("svo_token")}catch{}};
+async function rest(caminho,o={}){const r=await fetch(SUPABASE_URL+caminho,{...o,headers:{apikey:SUPABASE_KEY,"Content-Type":"application/json",...(token?{Authorization:"Bearer "+token}:{}),...o.headers}});if(!r.ok)throw r;return r}
+function sair(aviso=""){guardar("");todas=[];$("lista").textContent="";$("nums").textContent="";$("painel").hidden=true;$("login").hidden=false;$("lstatus").textContent=aviso}
+const falhou=e=>e.status===401?sair("Sua sessão terminou. Entre novamente."):$("pstatus").textContent="Não foi possível concluir. Tente novamente.";
+async function abrirPainel(){
+ const adm=await(await rest("/rest/v1/admins?select=user_id")).json();
+ if(!adm.length)return sair("Essa conta não tem acesso ao painel.");
+ $("login").hidden=true;$("painel").hidden=false;await listar()}
+async function listar(){$("pstatus").textContent="Carregando...";
+ try{todas=await(await rest("/rest/v1/avaliacoes?select=*&order=criada_em.desc&limit=1000")).json();$("pstatus").textContent="";desenhar()}catch(e){falhou(e)}}
+const no=(tag,texto,classe)=>{const e=document.createElement(tag);e.textContent=texto??"";if(classe)e.className=classe;return e};
+const filtradas=()=>{const f=$("filtro").value,q=$("busca").value.toLowerCase();
+ return todas.filter(a=>(f==="todas"||a.aprovada===(f==="aprovadas"))&&(a.email+" "+a.mensagem).toLowerCase().includes(q))};
+function desenhar(){
+ const media=todas.length?(todas.reduce((t,a)=>t+a.nota,0)/todas.length).toFixed(1).replace(".",","):"-";
+ $("nums").replaceChildren(...[["Total",todas.length],["Pendentes",todas.filter(a=>!a.aprovada).length],["Aprovadas",todas.filter(a=>a.aprovada).length],["Média de estrelas",media]].map(([r,v])=>{const d=no("div");d.append(no("b",v),no("span",r));return d}));
+ const l=filtradas();
+ $("lista").replaceChildren(...l.map(a=>{const c=no("article","","item-av");
+  const est=no("span");est.setAttribute("role","img");est.setAttribute("aria-label",a.nota+" de 5 estrelas");for(let k=0;k<5;k++)est.append(no("i","","st"+(k<a.nota?" on":"")));
+  const acoes=no("div","","acts");
+  const botao=(t,fn)=>{const b=no("button",t,"btn o");b.type="button";b.onclick=()=>fn(b);acoes.append(b)};
+  botao(a.aprovada?"Ocultar do site":"Aprovar",()=>mudar(a,{aprovada:!a.aprovada}));
+  botao(a.destaque?"Tirar destaque":"Destacar",()=>mudar(a,{destaque:!a.destaque}));
+  botao("Copiar e-mail",b=>navigator.clipboard.writeText(a.email).then(()=>b.textContent="Copiado",()=>$("pstatus").textContent="Selecione o e-mail e copie."));
+  botao("Apagar",b=>{if(b.dataset.ok)return apagar(a);b.dataset.ok=1;b.textContent="Confirmar exclusão";setTimeout(()=>{delete b.dataset.ok;b.textContent="Apagar"},4000)});
+  c.append(no("b",a.email),est,no("p",a.mensagem),no("small",new Date(a.criada_em).toLocaleString("pt-BR")+" · "+(a.aprovada?"Aprovada":"Pendente")+(a.destaque?" · Em destaque":""),"mute"),acoes);return c}));
+ if(!l.length)$("lista").append(no("p","Nenhuma avaliação aqui.","mute"))}
+async function mudar(a,m){try{await rest("/rest/v1/avaliacoes?id=eq."+a.id,{method:"PATCH",body:JSON.stringify(m)});Object.assign(a,m);desenhar();carregar()}catch(e){falhou(e)}}
+async function apagar(a){try{await rest("/rest/v1/avaliacoes?id=eq."+a.id,{method:"DELETE"});todas=todas.filter(x=>x!==a);desenhar();carregar()}catch(e){falhou(e)}}
+$("login").onsubmit=async e=>{e.preventDefault();
+ if(!ligado){$("lstatus").textContent="O login ainda não foi ativado. Siga o LEIA-ME.";return}
+ $("entrar").disabled=true;$("lstatus").textContent="Entrando...";
+ try{guardar("");const d=await(await rest("/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email:$("lemail").value.trim(),password:$("lsenha").value})})).json();
+  guardar(d.access_token);$("lsenha").value="";$("lstatus").textContent="";await abrirPainel()}
+ catch(x){guardar("");$("lstatus").textContent=x.status===400?"E-mail ou senha incorretos.":"Não foi possível entrar agora."}
+ $("entrar").disabled=false};
+$("sair").onclick=()=>sair();$("filtro").onchange=$("busca").oninput=desenhar;$("atualizar").onclick=listar;
+$("csv").onclick=()=>{const cel=v=>'"'+String(v).replace(/^([=+\-@\t\r])/,"'$1").replace(/"/g,'""')+'"';
+ const t=[["E-mail","Estrelas","Mensagem","Aprovada","Data"],...filtradas().map(a=>[a.email,a.nota,a.mensagem,a.aprovada?"Sim":"Não",new Date(a.criada_em).toLocaleString("pt-BR")])].map(l=>l.map(cel).join(";")).join("\r\n");
+ const u=URL.createObjectURL(new Blob(["\ufeff"+t],{type:"text/csv"})),k=document.createElement("a");k.href=u;k.download="avaliacoes-svo.csv";k.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+if(ligado&&token)abrirPainel().catch(()=>sair());
+</script>
+</body>
+</html>
